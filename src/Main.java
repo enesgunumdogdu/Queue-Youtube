@@ -7,20 +7,20 @@ public class Main {
         System.out.println("Hello World");
 
         Queue<Integer> queue = new LinkedList<>();
-        System.out.println("Queue 0.durum" +  queue);
-        System.out.println("Queue boş mu?" + queue.isEmpty());
+        System.out.println("Queue initial state: " +  queue);
+        System.out.println("Is queue empty? " + queue.isEmpty());
 
         queue.offer(15);
         queue.offer(20);
         queue.offer(30);
 
-        System.out.println("Queue boş mu?" + queue.isEmpty());
-        System.out.println("Queue 1.durum" +  queue);
+        System.out.println("Is queue empty? " + queue.isEmpty());
+        System.out.println("Queue state 1: " +  queue);
 
-        System.out.println("Queue ilk elemanı= " + queue.peek());
+        System.out.println("Queue first element = " + queue.peek());
 
         int removed = queue.poll();
-        System.out.println("Queue çıkarılan eleman = " + removed);
-        System.out.println("Queue 2.durum" +  queue);
+        System.out.println("Queue removed element = " + removed);
+        System.out.println("Queue state 2: " +  queue);
     }
 }
